@@ -1,0 +1,4 @@
+sdfdsa
+s
+adfsa
+ZeroDivisionError
